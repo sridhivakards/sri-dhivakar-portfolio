@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1100" width="960" height="1100">
+  <defs>
+    <radialGradient id="rq3" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="1100" fill="#09090b"/>
+  <rect width="960" height="1100" fill="url(#rq3)"/>
+  <text x="64" y="88" fill="#a5b4fc" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="5">RETAINIQ // CUSTOMER INTELLIGENCE</text>
+  <text x="64" y="142" fill="#ffffff" font-family="sans-serif" font-size="42" font-weight="900">CHURN SIMULATOR &amp; POWER BI</text>
+  <rect x="64" y="200" width="396" height="210" rx="28" fill="#111827" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="98" y="254" fill="#7dd3fc" font-family="sans-serif" font-size="14" letter-spacing="2">TRACKED ACCOUNTS</text>
+  <text x="98" y="330" fill="#ffffff" font-family="sans-serif" font-size="64" font-weight="900">3,200</text>
+  <text x="98" y="374" fill="#94a3b8" font-family="sans-serif" font-size="16">Subscriptions · Usage · Tickets</text>
+  <rect x="500" y="200" width="396" height="210" rx="28" fill="#111827" stroke="#f59e0b" stroke-opacity="0.35"/>
+  <text x="534" y="254" fill="#fcd34d" font-family="sans-serif" font-size="14" letter-spacing="2">EARLY WARNING ALERTS</text>
+  <text x="534" y="330" fill="#ffffff" font-family="sans-serif" font-size="64" font-weight="900">794</text>
+  <text x="534" y="374" fill="#94a3b8" font-family="sans-serif" font-size="16">0–100 Activity Score Engine</text>
+  <rect x="64" y="450" width="832" height="360" rx="32" fill="#111827" stroke="#d7e2ea" stroke-opacity="0.2"/>
+  <text x="104" y="516" fill="#e2e8f0" font-family="sans-serif" font-size="24" font-weight="700">Customer 360 · What-If Retention Simulator · Batch CSV</text>
+  <rect x="104" y="560" width="752" height="24" rx="12" fill="#1e293b"/>
+  <rect x="104" y="560" width="652" height="24" rx="12" fill="#38bdf8"/>
+  <text x="104" y="620" fill="#94a3b8" font-family="sans-serif" font-size="16">Logistic Regression ROC-AUC: 0.8681 (83.68% Recall)</text>
+  <rect x="104" y="655" width="752" height="24" rx="12" fill="#1e293b"/>
+  <rect x="104" y="655" width="640" height="24" rx="12" fill="#818cf8"/>
+  <text x="104" y="715" fill="#94a3b8" font-family="sans-serif" font-size="16">2-Layer ReLU Neural Network ROC-AUC: 0.8549 (3.11x Top-10% Lift)</text>
+  <text x="64" y="920" fill="#94a3b8" font-family="sans-serif" font-size="18" letter-spacing="2">PYTHON · SQLITE / POSTGRESQL · SCIKIT-LEARN · NEXT.JS 14 · POWER BI (DAX)</text>
+</svg>

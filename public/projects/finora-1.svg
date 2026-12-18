@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <radialGradient id="fg1" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </radialGradient>
+    <linearGradient id="fl1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="#09090b"/>
+  <rect width="960" height="540" fill="url(#fg1)"/>
+  <g stroke="#334155" stroke-width="1" opacity="0.3">
+    <line x1="0" y1="135" x2="960" y2="135"/><line x1="0" y1="270" x2="960" y2="270"/><line x1="0" y1="405" x2="960" y2="405"/>
+    <line x1="240" y1="0" x2="240" y2="540"/><line x1="480" y1="0" x2="480" y2="540"/><line x1="720" y1="0" x2="720" y2="540"/>
+  </g>
+  <text x="56" y="72" fill="#94a3b8" font-family="sans-serif" font-size="16" font-weight="600" letter-spacing="4">FINORA // ML PREDICTIONS</text>
+  <text x="56" y="114" fill="#f8fafc" font-family="sans-serif" font-size="30" font-weight="800">EXPENSE FORECAST &amp; ANOMALY ENGINE</text>
+  <rect x="56" y="156" width="265" height="150" rx="22" fill="#111827" stroke="#34d399" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="82" y="198" fill="#6ee7b7" font-family="sans-serif" font-size="14" letter-spacing="2">LINEAR REGRESSION</text>
+  <text x="82" y="246" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="800">MAE / RMSE</text>
+  <text x="82" y="280" fill="#94a3b8" font-family="sans-serif" font-size="14">Benchmark Regressor</text>
+  <rect x="348" y="156" width="265" height="150" rx="22" fill="#111827" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="374" y="198" fill="#7dd3fc" font-family="sans-serif" font-size="14" letter-spacing="2">RANDOM FOREST</text>
+  <text x="374" y="246" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="800">ENSEMBLE</text>
+  <text x="374" y="280" fill="#94a3b8" font-family="sans-serif" font-size="14">Flask API · ml_api.py</text>
+  <rect x="640" y="156" width="265" height="150" rx="22" fill="#111827" stroke="#f43f5e" stroke-opacity="0.4" stroke-width="1.5"/>
+  <text x="666" y="198" fill="#fda4af" font-family="sans-serif" font-size="14" letter-spacing="2">ISOLATION FOREST</text>
+  <text x="666" y="246" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="800">ANOMALIES</text>
+  <text x="666" y="280" fill="#94a3b8" font-family="sans-serif" font-size="14">Unsupervised Outlier Flag</text>
+  <path d="M56 445 Q240 340 420 400 T720 350 T904 375" fill="none" stroke="url(#fl1)" stroke-width="5" stroke-linecap="round"/>
+  <text x="56" y="495" fill="#94a3b8" font-family="sans-serif" font-size="15" letter-spacing="2">PYTHON · FLASK · SCIKIT-LEARN · SUPABASE POSTGRESQL (RLS)</text>
+</svg>

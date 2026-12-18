@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <radialGradient id="rq2" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3"/>
+      <stop offset="60%" stop-color="#0f172a" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#09090b"/>
+  <rect width="960" height="540" fill="url(#rq2)"/>
+  <text x="56" y="72" fill="#7dd3fc" font-family="sans-serif" font-size="16" font-weight="600" letter-spacing="4">RETAINIQ // CHURN PIPELINE</text>
+  <text x="56" y="114" fill="#f8fafc" font-family="sans-serif" font-size="30" font-weight="800">ZERO-LEAKAGE ML BENCHMARK</text>
+  <rect x="56" y="156" width="268" height="156" rx="22" fill="#111827" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="82" y="198" fill="#7dd3fc" font-family="sans-serif" font-size="13" letter-spacing="2">LOGISTIC REGRESSION</text>
+  <text x="82" y="252" fill="#ffffff" font-family="sans-serif" font-size="40" font-weight="900">0.8681</text>
+  <text x="82" y="286" fill="#94a3b8" font-family="sans-serif" font-size="14">ROC-AUC · 83.68% Recall</text>
+  <rect x="346" y="156" width="268" height="156" rx="22" fill="#111827" stroke="#a78bfa" stroke-opacity="0.4"/>
+  <text x="372" y="198" fill="#c4b5fd" font-family="sans-serif" font-size="13" letter-spacing="2">2-LAYER RELU NN</text>
+  <text x="372" y="252" fill="#ffffff" font-family="sans-serif" font-size="40" font-weight="900">3.11x</text>
+  <text x="372" y="286" fill="#94a3b8" font-family="sans-serif" font-size="14">Top-10% Lift · 0.8549 AUC</text>
+  <rect x="636" y="156" width="268" height="156" rx="22" fill="#111827" stroke="#34d399" stroke-opacity="0.4"/>
+  <text x="662" y="198" fill="#6ee7b7" font-family="sans-serif" font-size="13" letter-spacing="2">RANDOM FOREST</text>
+  <text x="662" y="252" fill="#ffffff" font-family="sans-serif" font-size="40" font-weight="900">72.61%</text>
+  <text x="662" y="286" fill="#94a3b8" font-family="sans-serif" font-size="14">Precision · 2,080 / 480 / 640</text>
+  <rect x="56" y="344" width="848" height="118" rx="22" fill="#111827" stroke="#d7e2ea" stroke-opacity="0.18"/>
+  <text x="86" y="392" fill="#e2e8f0" font-family="sans-serif" font-size="20" font-weight="700">8-Table Normalized SQL Warehouse + sql.js WebAssembly Workbench</text>
+  <text x="86" y="428" fill="#94a3b8" font-family="sans-serif" font-size="15">3,200 SaaS Accounts · K-Means (k=4) Segmentation · 794 Early Warning Alerts</text>
+</svg>

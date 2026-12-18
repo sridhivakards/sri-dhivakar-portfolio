@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1100" width="960" height="1100">
+  <defs>
+    <radialGradient id="va3" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="1100" fill="#09090b"/>
+  <rect width="960" height="1100" fill="url(#va3)"/>
+  <text x="64" y="88" fill="#6ee7b7" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="5">VOLTAXIS MOTORS // EV TELEMETRY</text>
+  <text x="64" y="142" fill="#ffffff" font-family="sans-serif" font-size="42" font-weight="900">STATE OF HEALTH &amp; RUL CURVES</text>
+  <rect x="64" y="210" width="832" height="440" rx="32" fill="#111827" stroke="#34d399" stroke-opacity="0.35"/>
+  <path d="M120 310 C280 320 420 375 560 455 C680 520 760 555 835 585" fill="none" stroke="#34d399" stroke-width="6" stroke-linecap="round"/>
+  <line x1="120" y1="510" x2="835" y2="510" stroke="#f59e0b" stroke-width="2" stroke-dasharray="10 8"/>
+  <circle cx="430" cy="384" r="9" fill="#f59e0b"/>
+  <circle cx="585" cy="468" r="9" fill="#f59e0b"/>
+  <text x="120" y="275" fill="#94a3b8" font-family="sans-serif" font-size="16">Measured SOH (%) vs End-of-Life Threshold (1.4 Ah)</text>
+  <text x="120" y="495" fill="#fcd34d" font-family="sans-serif" font-size="14">EOL Threshold · 3-Sigma Anomaly Detection</text>
+  <rect x="64" y="695" width="396" height="185" rx="28" fill="#111827" stroke="#d7e2ea" stroke-opacity="0.2"/>
+  <text x="98" y="750" fill="#6ee7b7" font-family="sans-serif" font-size="14" letter-spacing="2">MODEL ARCHITECTURE</text>
+  <text x="98" y="805" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="800">300 TREES</text>
+  <text x="98" y="844" fill="#94a3b8" font-family="sans-serif" font-size="15">Leave-One-Battery-Out CV</text>
+  <rect x="500" y="695" width="396" height="185" rx="28" fill="#111827" stroke="#d7e2ea" stroke-opacity="0.2"/>
+  <text x="534" y="750" fill="#7dd3fc" font-family="sans-serif" font-size="14" letter-spacing="2">DEPLOYMENT</text>
+  <text x="534" y="805" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="800">SERVERLESS</text>
+  <text x="534" y="844" fill="#94a3b8" font-family="sans-serif" font-size="15">Vercel + MySQL + Supabase RLS</text>
+  <text x="64" y="965" fill="#94a3b8" font-family="sans-serif" font-size="18" letter-spacing="2">PYTHON · SCIKIT-LEARN · PANDAS · NUMPY · SCIPY · SVG/JS</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <radialGradient id="va2" cx="45%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#0f172a" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="#09090b"/>
+  <rect width="960" height="540" fill="url(#va2)"/>
+  <text x="56" y="72" fill="#6ee7b7" font-family="sans-serif" font-size="16" font-weight="600" letter-spacing="4">VOLTAXIS MOTORS // NASA AMES LI-ION</text>
+  <text x="56" y="114" fill="#f8fafc" font-family="sans-serif" font-size="30" font-weight="800">SOH &amp; RUL RANDOM FOREST PIPELINE</text>
+  <rect x="56" y="156" width="268" height="156" rx="22" fill="#111827" stroke="#34d399" stroke-opacity="0.4"/>
+  <text x="82" y="198" fill="#6ee7b7" font-family="sans-serif" font-size="13" letter-spacing="2">DISCHARGE CYCLES</text>
+  <text x="82" y="252" fill="#ffffff" font-family="sans-serif" font-size="40" font-weight="900">636</text>
+  <text x="82" y="286" fill="#94a3b8" font-family="sans-serif" font-size="14">4 Cells: B0005–B0018</text>
+  <rect x="346" y="156" width="268" height="156" rx="22" fill="#111827" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="372" y="198" fill="#7dd3fc" font-family="sans-serif" font-size="13" letter-spacing="2">LOBO SOH MAE</text>
+  <text x="372" y="252" fill="#ffffff" font-family="sans-serif" font-size="40" font-weight="900">1.7–2.9%</text>
+  <text x="372" y="286" fill="#94a3b8" font-family="sans-serif" font-size="14">300-Tree RandomForest</text>
+  <rect x="636" y="156" width="268" height="156" rx="22" fill="#111827" stroke="#f59e0b" stroke-opacity="0.4"/>
+  <text x="662" y="198" fill="#fcd34d" font-family="sans-serif" font-size="13" letter-spacing="2">PURE-PYTHON API</text>
+  <text x="662" y="252" fill="#ffffff" font-family="sans-serif" font-size="40" font-weight="900">1.51 MB</text>
+  <text x="662" y="286" fill="#94a3b8" font-family="sans-serif" font-size="14">rf_models.json.gz</text>
+  <rect x="56" y="344" width="848" height="118" rx="22" fill="#111827" stroke="#d7e2ea" stroke-opacity="0.18"/>
+  <text x="86" y="392" fill="#e2e8f0" font-family="sans-serif" font-size="20" font-weight="700">Zero-Dependency Vercel Serverless API (/api/predict) + CSV Scoring</text>
+  <text x="86" y="428" fill="#94a3b8" font-family="sans-serif" font-size="15">3-Sigma Rolling-Median Anomaly Detection · 5.8–13.0 Cycles RUL MAE · Supabase RLS</text>
+</svg>
